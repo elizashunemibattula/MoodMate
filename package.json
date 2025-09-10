@@ -1,0 +1,55 @@
+{
+  "name": "moodmate-mental-health-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-powered mental health companion with emotion recognition",
+  "keywords": [
+    "mental-health",
+    "emotion-recognition",
+    "ai",
+    "react",
+    "typescript"
+  ],
+  "author": "MOODMATE Team",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "start": "npm run dev",
+    "build:prod": "npm run build && npm run preview",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist node_modules package-lock.json && npm install"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.15.0",
+    "firebase": "^12.0.0",
+    "lucide-react": "^0.344.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.7.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.9.1",
+    "@types/node": "^24.3.0",
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^5.0.1",
+    "autoprefixer": "^10.4.18",
+    "eslint": "^9.9.1",
+    "eslint-plugin-react-hooks": "^5.1.0-rc.0",
+    "eslint-plugin-react-refresh": "^0.4.11",
+    "globals": "^15.9.0",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5.5.3",
+    "typescript-eslint": "^8.3.0",
+    "vite": "^7.1.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
